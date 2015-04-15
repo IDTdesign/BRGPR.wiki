@@ -3,6 +3,7 @@
 - [ ] docpad
 - [ ] grunt
 - [ ] bower
+- [ ] deploy tasks
 
 # Navigation
 
