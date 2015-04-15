@@ -9,6 +9,7 @@
   - [ ] optimize images
   - [ ] css and js linting
   - [ ] html validation
+  - [ ] SVG-sprites
 - [x] bower
   - [x] normalize
   - [x] modernizr
