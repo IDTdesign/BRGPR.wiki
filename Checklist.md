@@ -42,6 +42,7 @@ Main navigation:
 - [ ] Modernizr
 - [ ] Pick up alternative font
 - [ ] Make progressive font loading
+- [ ] Pop-ups
 - [ ] Scroll effects: smooth hash navigation
 - [ ] Animated illustrations
 
