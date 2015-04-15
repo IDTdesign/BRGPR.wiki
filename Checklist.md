@@ -1,9 +1,9 @@
-# Dependencies
+# Development
 
-- [ ] docpad
-- [ ] grunt
-- [ ] bower
-- [ ] deploy tasks
+- [x] docpad
+- [x] grunt
+- [x] bower
+- [x] deploy tasks
 
 # Navigation
 
