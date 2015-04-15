@@ -30,4 +30,21 @@ Main navigation:
   - [ ] Log In
   - [ ] Register
 
+# Design strategy
 
+## Core
+
+- [ ] Content
+- [ ] Responsive images
+
+## Enhancements
+
+- [ ] Modernizr
+- [ ] Pick up alternative font
+- [ ] Make progressive font loading
+- [ ] Scroll effects: smooth hash navigation
+- [ ] Animated illustrations
+
+## Leftovers
+
+- [ ] Google Analytics
