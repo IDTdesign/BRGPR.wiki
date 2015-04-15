@@ -7,7 +7,8 @@
   - [x] concat and minify css and js
   - [x] custom modernizr build
   - [x] optimize images
-  - [ ] css and js linting
+  - [x] css linting
+  - [ ] js linting
   - [ ] html validation
   - [ ] SVG-sprites
 - [x] bower
