@@ -62,6 +62,8 @@ Main navigation:
 - [ ] Pop-ups
 - [ ] Scroll effects: smooth hash navigation
 - [ ] Animated illustrations
+- [ ] Scroll Spy
+- [ ] Change title on scroll
 
 ## Leftovers
 
