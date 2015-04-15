@@ -6,7 +6,7 @@
 - [x] grunt
   - [x] concat and minify css and js
   - [x] custom modernizr build
-  - [ ] optimize images
+  - [x] optimize images
   - [ ] css and js linting
   - [ ] html validation
   - [ ] SVG-sprites
