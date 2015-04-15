@@ -1,9 +1,18 @@
 # Development
 
 - [x] docpad
+  - [x] gZIP
 - [x] grunt
+  - [x] concat and minify css and js
+  - [x] custom modernizr build
+  - [ ] optimize images
+  - [ ] css and js linting
+  - [ ] html validation
 - [x] bower
 - [x] deploy tasks
+  - [x] Github pages
+  - [ ] Live server
+
 
 # Navigation
 
