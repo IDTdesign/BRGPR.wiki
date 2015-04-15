@@ -9,7 +9,7 @@
   - [x] optimize images
   - [x] css linting
   - [ ] js linting
-  - [ ] html validation
+  - [x] html validation
   - [ ] SVG-sprites
 - [x] bower
   - [x] normalize
