@@ -2,6 +2,7 @@
 
 - [x] docpad
   - [x] gZIP
+  - [x] sitemap
 - [x] grunt
   - [x] concat and minify css and js
   - [x] custom modernizr build
@@ -9,6 +10,10 @@
   - [ ] css and js linting
   - [ ] html validation
 - [x] bower
+  - [x] normalize
+  - [x] modernizr
+  - [ ] jQuery
+  - [ ] smooth scroll
 - [x] deploy tasks
   - [x] Github pages
   - [ ] Live server
