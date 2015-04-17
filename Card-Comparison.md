@@ -1,5 +1,6 @@
 |                                    | Express | Personal PLUS | Perspnal MAX |  Family  |
 |------------------------------------|--------:|--------------:|-------------:|---------:|
+| **Main Features**                  |         |               |              |          |
 | Annual Load Limit                  |   £ 300 |       £ 1,900 |     £ 12,000 | £ 12,000 |
 | Maximum card balance               |   £ 300 |       £ 1,900 |      £ 5,000 |  £ 5,000 |
 | Reloadable                         |         |             ✔ |            ✔ |        ✔ |
@@ -11,6 +12,7 @@
 | Shop anywhere                      |       ✔ |             ✔ |            ✔ |        ✔ |
 | Receive free International minutes |       ✘ |             ✔ |            ✔ |        ✔ |
 | Direct UK bank account loads       |       ✘ |             ✔ |            ✔ |        ✔ |
+| **Pricing**                        |         |               |              |          |
 | NO transaction fee                 |       ✔ |             ✔ |            ✔ |        ✔ |
 | Additional card                    |     n/a |           n/a |       £ 5.00 |   £ 5.00 |
 | Card to card transfer              |     n/a |           n/a |       £ 1.00 |     FREE |
